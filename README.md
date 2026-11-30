@@ -42,12 +42,12 @@ Total: **53,704** lines of code across **312** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 12 | 1 | 3 | 2 | 12 |
-| last60d | 2026-09-30 | 0 | 18 | 1 | 3 | 5 | 19 |
-| 90d | 2026-08-31 | 0 | 34 | 1 | 5 | 6 | 34 |
-| last180d | 2026-06-02 | 0 | 71 | 1 | 14 | 12 | 93 |
-| 360d | 2025-12-04 | 0 | 123 | 1 | 30 | 17 | 168 |
-| last720d | 2024-12-09 | 0 | 232 | 1 | 86 | 28 | 328 |
+| 30d | 2026-10-31 | 0 | 12 | 1 | 3 | 2 | 12 |
+| last60d | 2026-10-01 | 0 | 18 | 1 | 3 | 5 | 19 |
+| 90d | 2026-09-01 | 0 | 34 | 1 | 5 | 6 | 34 |
+| last180d | 2026-06-03 | 0 | 71 | 1 | 14 | 12 | 93 |
+| 360d | 2025-12-05 | 0 | 123 | 1 | 30 | 17 | 168 |
+| last720d | 2024-12-10 | 0 | 232 | 1 | 86 | 28 | 328 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for globalping lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:47:49Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:14:04Z._

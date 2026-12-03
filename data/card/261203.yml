@@ -1,0 +1,154 @@
+about:
+  description: "A global network of probes to run network tests like ping, traceroute and DNS resolve"
+  license: NOASSERTION
+  homepage: https://globalping.io
+  head: fe135c2
+  archived: false
+  latestVersion: ""
+  latestRelease: ""
+  latestPrerelease: ""
+  collectedAt: 2026-12-03T00:32:17Z
+timeline:
+  created: 2022-02-19
+  lastCommit: 2026-12-02
+  lastVersion: 
+  lastRelease: 
+  lastPrerelease: 
+popularity:
+  star: 635
+  watcher: 7
+  fork: 61
+  release: 0
+  contributor: 16
+  pullRequest: 539
+  issue: 400
+language:
+  TypeScript: 1141239
+  JavaScript: 57159
+  Shell: 3182
+  Dockerfile: 1526
+  HTML: 626
+totalBytes: 1203732
+recent:
+  last30d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 15
+    openPR: 0
+    closedIssue: 3
+    openIssue: 3
+    commit: 16
+  last60d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 22
+    openPR: 0
+    closedIssue: 3
+    openIssue: 6
+    commit: 23
+  last90d:
+    since: 2026-09-04
+    release: 0
+    mergedPR: 37
+    openPR: 0
+    closedIssue: 5
+    openIssue: 7
+    commit: 38
+  last180d:
+    since: 2026-06-06
+    release: 0
+    mergedPR: 73
+    openPR: 0
+    closedIssue: 14
+    openIssue: 13
+    commit: 97
+  last360d:
+    since: 2025-12-08
+    release: 0
+    mergedPR: 127
+    openPR: 0
+    closedIssue: 30
+    openIssue: 18
+    commit: 172
+  last720d:
+    since: 2024-12-13
+    release: 0
+    mergedPR: 234
+    openPR: 0
+    closedIssue: 85
+    openIssue: 29
+    commit: 332
+total:
+  release: 0
+  mergedPR: 513
+  openPR: 0
+  closedIssue: 354
+  openIssue: 46
+  commit: 1020
+---
+path: /home/runner/.x-repo/github.com/jsdelivr/globalping
+collectedAt: 2026-12-03T00:32:19Z
+loc:
+  TypeScript:
+    code: 29546
+    comments: 255
+    blanks: 5681
+    files: 254
+  Json:
+    code: 19665
+    comments: 0
+    blanks: 0
+    files: 14
+  Yaml:
+    code: 2979
+    comments: 3
+    blanks: 28
+    files: 10
+  JavaScript:
+    code: 1750
+    comments: 33
+    blanks: 189
+    files: 29
+  Bitbake:
+    code: 353
+    comments: 8218
+    blanks: 837
+    files: 5
+  Sql:
+    code: 179
+    comments: 1
+    blanks: 20
+    files: 4
+  Sh:
+    code: 88
+    comments: 6
+    blanks: 26
+    files: 3
+  Dockerfile:
+    code: 34
+    comments: 0
+    blanks: 11
+    files: 2
+  Html:
+    code: 15
+    comments: 0
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 812
+    blanks: 343
+    files: 14
+  Text:
+    code: 0
+    comments: 2224
+    blanks: 3
+    files: 6
+total:
+  code: 54682
+  comments: 11569
+  blanks: 7154
+  files: 342
+---
+
+---

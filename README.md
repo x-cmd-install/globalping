@@ -14,14 +14,14 @@ x install globalping
 
 ## Code insight
 
-Total: **54,506** lines of code across **315** files in the top 5 languages.
+Total: **55,166** lines of code across **319** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 30,046 | 256 | 5,788 | 257 |
-| Json | 19,072 | 0 | 0 | 14 |
-| Yaml | 2,969 | 3 | 24 | 10 |
-| JavaScript | 1,750 | 33 | 189 | 29 |
+| TypeScript | 30,659 | 301 | 5,915 | 260 |
+| Json | 19,108 | 0 | 0 | 14 |
+| Yaml | 2,972 | 3 | 24 | 10 |
+| JavaScript | 1,758 | 34 | 190 | 30 |
 | Bitbake | 353 | 8,218 | 837 | 5 |
 
 ## Source
@@ -36,18 +36,18 @@ Total: **54,506** lines of code across **315** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 518 · **Open PRs**: 2 · **Closed issues**: 356 · **Open issues**: 45 · **Commits**: 1025
+- **Releases**: 0 · **Merged PRs**: 522 · **Open PRs**: 1 · **Closed issues**: 356 · **Open issues**: 45 · **Commits**: 1029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 18 | 2 | 3 | 3 | 20 |
-| last60d | 2026-10-10 | 0 | 27 | 2 | 5 | 5 | 28 |
-| 90d | 2026-09-10 | 0 | 34 | 2 | 5 | 6 | 35 |
-| last180d | 2026-06-12 | 0 | 77 | 2 | 16 | 12 | 98 |
-| 360d | 2025-12-14 | 0 | 131 | 2 | 31 | 17 | 175 |
-| last720d | 2024-12-19 | 0 | 235 | 2 | 85 | 28 | 321 |
+| 30d | 2026-11-10 | 0 | 22 | 1 | 3 | 3 | 24 |
+| last60d | 2026-10-11 | 0 | 31 | 1 | 5 | 5 | 32 |
+| 90d | 2026-09-11 | 0 | 37 | 1 | 5 | 6 | 39 |
+| last180d | 2026-06-13 | 0 | 81 | 1 | 16 | 12 | 102 |
+| 360d | 2025-12-15 | 0 | 135 | 1 | 31 | 17 | 179 |
+| last720d | 2024-12-20 | 0 | 239 | 1 | 85 | 28 | 325 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for globalping lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:58:59Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:39:25Z._

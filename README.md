@@ -32,22 +32,26 @@ Total: **55,166** lines of code across **319** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 640 · **Forks**: 62 · **Open issues**: 401 · **Contributors**: 16
+- **Stars**: 641 · **Forks**: 62 · **Open issues**: 401 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 522 · **Open PRs**: 1 · **Closed issues**: 356 · **Open issues**: 45 · **Commits**: 1029
+- **Releases**: 0 · **Merged PRs**: 522 · **Open PRs**: 2 · **Closed issues**: 356 · **Open issues**: 45 · **Commits**: 1029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 22 | 1 | 3 | 3 | 24 |
-| last60d | 2026-10-11 | 0 | 31 | 1 | 5 | 5 | 32 |
-| 90d | 2026-09-11 | 0 | 37 | 1 | 5 | 6 | 39 |
-| last180d | 2026-06-13 | 0 | 81 | 1 | 16 | 12 | 102 |
-| 360d | 2025-12-15 | 0 | 135 | 1 | 31 | 17 | 179 |
-| last720d | 2024-12-20 | 0 | 239 | 1 | 85 | 28 | 325 |
+| 30d | 2026-11-11 | 0 | 22 | 2 | 3 | 3 | 24 |
+| last60d | 2026-10-12 | 0 | 31 | 2 | 5 | 4 | 32 |
+| 90d | 2026-09-12 | 0 | 37 | 2 | 5 | 6 | 39 |
+| last180d | 2026-06-14 | 0 | 81 | 2 | 16 | 12 | 102 |
+| 360d | 2025-12-16 | 0 | 134 | 2 | 31 | 17 | 179 |
+| last720d | 2024-12-21 | 0 | 239 | 2 | 85 | 28 | 325 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/globalping). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -58,4 +62,4 @@ Install metadata for globalping lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:39:25Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:14:35Z._

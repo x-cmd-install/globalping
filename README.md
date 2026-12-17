@@ -14,11 +14,11 @@ x install globalping
 
 ## Code insight
 
-Total: **55,279** lines of code across **320** files in the top 5 languages.
+Total: **55,300** lines of code across **320** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 30,772 | 303 | 5,941 | 261 |
+| TypeScript | 30,793 | 303 | 5,950 | 261 |
 | Json | 19,108 | 0 | 0 | 14 |
 | Yaml | 2,972 | 3 | 24 | 10 |
 | JavaScript | 1,758 | 34 | 190 | 30 |
@@ -36,18 +36,18 @@ Total: **55,279** lines of code across **320** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 524 · **Open PRs**: 2 · **Closed issues**: 358 · **Open issues**: 44 · **Commits**: 1033
+- **Releases**: 0 · **Merged PRs**: 525 · **Open PRs**: 2 · **Closed issues**: 358 · **Open issues**: 44 · **Commits**: 1034
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 21 | 2 | 3 | 1 | 22 |
-| last60d | 2026-10-17 | 0 | 32 | 2 | 6 | 2 | 34 |
-| 90d | 2026-09-17 | 0 | 37 | 2 | 7 | 4 | 41 |
-| last180d | 2026-06-19 | 0 | 80 | 2 | 18 | 11 | 92 |
-| 360d | 2025-12-21 | 0 | 136 | 2 | 32 | 16 | 183 |
-| last720d | 2024-12-26 | 0 | 241 | 2 | 87 | 27 | 328 |
+| 30d | 2026-11-17 | 0 | 21 | 2 | 3 | 1 | 23 |
+| last60d | 2026-10-18 | 0 | 33 | 2 | 6 | 2 | 35 |
+| 90d | 2026-09-18 | 0 | 38 | 2 | 7 | 4 | 42 |
+| last180d | 2026-06-20 | 0 | 80 | 2 | 18 | 11 | 93 |
+| 360d | 2025-12-22 | 0 | 136 | 2 | 32 | 16 | 184 |
+| last720d | 2024-12-27 | 0 | 242 | 2 | 87 | 27 | 329 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for globalping lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:25:29Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:34:17Z._

@@ -32,7 +32,7 @@ Total: **55,710** lines of code across **320** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 648 · **Forks**: 63 · **Open issues**: 403 · **Contributors**: 16
+- **Stars**: 648 · **Forks**: 64 · **Open issues**: 403 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -42,12 +42,16 @@ Total: **55,710** lines of code across **320** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 23 | 1 | 3 | 2 | 22 |
-| last60d | 2026-10-23 | 0 | 34 | 1 | 6 | 3 | 39 |
-| 90d | 2026-09-23 | 0 | 39 | 1 | 7 | 5 | 44 |
-| last180d | 2026-06-25 | 0 | 84 | 1 | 17 | 12 | 97 |
-| 360d | 2025-12-27 | 0 | 140 | 1 | 32 | 17 | 187 |
-| last720d | 2025-01-01 | 0 | 245 | 1 | 87 | 28 | 330 |
+| 30d | 2026-11-23 | 0 | 23 | 1 | 2 | 2 | 22 |
+| last60d | 2026-10-24 | 0 | 34 | 1 | 6 | 3 | 39 |
+| 90d | 2026-09-24 | 0 | 39 | 1 | 7 | 5 | 44 |
+| last180d | 2026-06-26 | 0 | 84 | 1 | 17 | 12 | 97 |
+| 360d | 2025-12-28 | 0 | 140 | 1 | 32 | 17 | 187 |
+| last720d | 2025-01-02 | 0 | 245 | 1 | 87 | 28 | 330 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/globalping). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -58,4 +62,4 @@ Install metadata for globalping lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:58:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:49:26Z._

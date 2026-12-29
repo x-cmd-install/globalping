@@ -36,18 +36,18 @@ Total: **55,710** lines of code across **320** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 529 · **Open PRs**: 1 · **Closed issues**: 359 · **Open issues**: 45 · **Commits**: 1038
+- **Releases**: 0 · **Merged PRs**: 530 · **Open PRs**: 1 · **Closed issues**: 359 · **Open issues**: 45 · **Commits**: 1039
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 19 | 1 | 3 | 2 | 16 |
-| last60d | 2026-10-29 | 0 | 33 | 1 | 7 | 3 | 34 |
-| 90d | 2026-09-29 | 0 | 38 | 1 | 8 | 5 | 42 |
-| last180d | 2026-07-01 | 0 | 83 | 1 | 18 | 12 | 95 |
-| 360d | 2026-01-02 | 0 | 139 | 1 | 33 | 17 | 183 |
-| last720d | 2025-01-07 | 0 | 244 | 1 | 88 | 28 | 330 |
+| 30d | 2026-11-29 | 0 | 20 | 1 | 3 | 2 | 17 |
+| last60d | 2026-10-30 | 0 | 33 | 1 | 7 | 3 | 35 |
+| 90d | 2026-09-30 | 0 | 39 | 1 | 8 | 5 | 43 |
+| last180d | 2026-07-02 | 0 | 84 | 1 | 18 | 12 | 96 |
+| 360d | 2026-01-03 | 0 | 140 | 1 | 33 | 17 | 184 |
+| last720d | 2025-01-08 | 0 | 245 | 1 | 88 | 28 | 331 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for globalping lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:46:34Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:55:00Z._
